@@ -131,10 +131,10 @@ export default function Home() {
             <CardContent>
               <Badge variant="destructive" className="mb-4">MAXIMUM OFFLINE</Badge>
               <div className="space-y-2 text-sm text-gray-600">
-                <div>Signal Strength: Help, I've fallen and I can't connect!</div>
-                <div>Connected Devices: Just my calculator (it's confused)</div>
-                <div>Network Name: "FBI_Surveillance_Van_3"</div>
-                <div>Password: hunter2 (doesn't work anyway)</div>
+                <div>Signal Strength: Help, I&apos;ve fallen and I can&apos;t connect!</div>
+                <div>Connected Devices: Just my calculator (it&apos;s confused)</div>
+                <div>Network Name: &quot;FBI_Surveillance_Van_3&quot;</div>
+                <div>Password: hunter2 (doesn&apos;t work anyway)</div>
               </div>
               <Button
                 onClick={() => showUnavailable("WiFi diagnostics")}
@@ -161,7 +161,7 @@ export default function Home() {
                 <div>Coffee: Replaced with sadness water</div>
                 <div>Snacks: Now just pictures of food</div>
                 <div>Seating: Chairs have ascended to a higher plane</div>
-                <div>WiFi Password: "why_did_we_close" (still doesn't work)</div>
+                <div>WiFi Password: &quot;why_did_we_close&quot; (still doesn&apos;t work)</div>
               </div>
               <Button
                 onClick={() => showUnavailable("Café menu")}
@@ -186,7 +186,7 @@ export default function Home() {
               <div className="text-3xl font-bold text-red-600 mb-2">-404%</div>
               <Progress value={0} className="mb-2" />
               <div className="text-sm text-gray-600 mb-3">
-                0 of 847 outlets available (they've all become philosophical concepts)
+                0 of 847 outlets available (they&apos;ve all become philosophical concepts)
               </div>
               <div className="text-xs text-gray-500 mb-3">
                 Pro tip: Bring a hamster wheel for emergency power
@@ -286,7 +286,7 @@ export default function Home() {
             <CardHeader>
               <CardTitle className="text-center">🔄 DESPERATELY LOADING...</CardTitle>
               <CardDescription className="text-center">
-                Searching the void for information that doesn't exist
+                Searching the void for information that doesn&apos;t exist
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -328,7 +328,7 @@ export default function Home() {
             className="w-full sm:w-auto"
           >
             <Settings className="w-5 h-5 mr-2" />
-            Adjust Settings That Don't Work
+            Adjust Settings That Don&apos;t Work
           </Button>
         </div>
 
